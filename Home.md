@@ -12,3 +12,8 @@ $ git submodule update
 ```
 From documentation: [7.11 Git Tools - Submodules](http://git-scm.com/book/en/v2/Git-Tools-Submodules)
 
+# Update submodule
+
+```
+git submodule update --remote
+```
