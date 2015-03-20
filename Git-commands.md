@@ -55,5 +55,5 @@ real	0m6.840s
 user	0m5.947s
 sys	0m1.692s
 ```
-When using reverse, the execution seems to be faster with both commands.
+When using reverse, the execution seems to be faster in both commands.
 
