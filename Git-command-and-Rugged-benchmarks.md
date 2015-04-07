@@ -1,13 +1,11 @@
-
-
-
-
-
-
-
 ## Benchmarks comparing `git blame` and Rugged gem
 The following benchmarks were computed in https://github.com/git/git.git repo at v2.3.0 with 38587 commits.
-#### 1. Blame benchmark
+
+#### 1. Git log benchmark
+
+https://github.com/libgit2/rugged/issues/343
+
+#### 2. Git blame benchmark
 * Using `git blame` 
 ```
 $ time git blame merge.c -L 53,55  | cat
