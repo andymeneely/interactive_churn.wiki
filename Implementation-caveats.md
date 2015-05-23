@@ -48,4 +48,8 @@ user	20m45.708s
 sys	1m14.195s
 ```
 
+We can see the big difference when computing regular churn and interactive churn.
 
+### Churn and interactive churn
+
+the current design does not allow to compute regular churn and interactive churn at the same time, they are mutually exclusive option. It shouldn't be hard to make possible to compute both at the same time.
