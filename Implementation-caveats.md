@@ -18,7 +18,7 @@ Open3.popen3(GIT_CMD + sub_cmd) do |i, o, e, t|
   result
 end
 ```
-But I made some changes in specs to make them pass, i.e. my name `Héctor Valdecantos` has to be written as  `HÃ©ctor Valdecantos`.
+But I made some changes in specs to make them pass, i.e. my name `Héctor Valdecantos` has to be written as  `HÃ©ctor Valdecantos`. I have found weird names, even empty names.
 
 ### Execution time
 
